@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://Aleena-fatima2025.github.io/portfolio/">
-    <img src="https://raw.githubusercontent.com/Aleena-fatima2025/portfolio/main/AutonomousSystems_Portfolio-GoogleChrome2026-05-2501-14-00-ezgif.com-crop.gif" width="100%" alt="Bioluminescent Marine Kinematics Interface">
+    <img src="AutonomousSystems_Portfolio-GoogleChrome2026-05-2501-14-00-ezgif.com-crop.gif" width="100%" alt="Bioluminescent Marine Kinematics Interface">
   </a>
   
   <br>
